@@ -1,0 +1,18 @@
+# Rust derleme çıktıları
+/target/
+**/*.rs.bk
+*.pdb
+
+# Selftest çıktısı (tools/compare.py tarafından okunur, üretilir)
+tools/rust_output.json
+
+# Geliştirme ekran görüntüleri
+tools/shot.png
+
+# Editör / işletim sistemi dosyaları
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
